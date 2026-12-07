@@ -5,8 +5,18 @@ public class ComputerNetwork
 {
     System.out.println("출력");
 
-    List<String> list = new ArrayList<>();
+    protected String name = " ";
+    protected int property = 0;
+    List<String> namelist = new ArrayList<>(); // 사용자명 담을 리스트
+    List<String> propertylist = new ArrayList<>(); // 자산 담을 리스트
 
+    public ComputerNetwork(String name, int property)
+    {
+        this.name = name;
+        this.property = property;
+        namelist.add(name);
+        propertylist(property);
+    }
     public void registerAsset // 자산 등록
     {
         System.out.println("자산 등록");
