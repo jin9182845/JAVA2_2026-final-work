@@ -3,12 +3,14 @@ import java.util.Scanner; // import java.util.*; 프로그래머스는 통합 �
 void main()
 {
     scanner sc = new Scanner(System.in);
-
+    //for 반복문으로 계속 저장할 구조를 만들지 고민중
+    ComputerNetwork computerNetwork = new ComputerNetwork();
     System.out.println("부여할 사용자 성함 : ");
     String name = sc.next(); // Todo : 추후 객체 지향으로 처리
     System.out.println("부여할 사원 ID : ");
     String id = sc.nextInt();
 
+    ComputerNetwork computerNetwork = new ComputerNetwork
     // Todo : 전산상 입력
     // char : 사용자명 입력을 scanner로 받아서 다른 class에다가 저장?
     // int : 동명의 사용자를 고려하여, 입력된 순번을 구분할 것.
