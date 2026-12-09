@@ -1,7 +1,7 @@
 import.java.util.Scanner;   // Todo : 추후 util.*;으로 통합 가능할 듯
 import.java.util.ArrayList;
 
-public class ComputerNetwork
+public class ComputerNetwork // 사용자명과 자산관련 메서드를 실행시킬 클래스
 {
     System.out.println("출력");
 
@@ -17,6 +17,7 @@ public class ComputerNetwork
         namelist.add(name);
         propertylist(property);
     }
+
     public void registerAsset // 자산 등록
     {
         System.out.println("자산 등록");
@@ -51,6 +52,7 @@ public class ComputerNetwork
     {
         System.out.println("사용자별 자산 회수");
     }
+
     /*public void int setName() // 성함 저장하는 메서드
     {
         System.out.println("입력받은 매개변수로 리스트에 성함 저장할 것");
@@ -62,6 +64,7 @@ public class ComputerNetwork
         System.out.println("입력받은 매개변수로 리스트에 식별 ID 저장할 것");
         //list.add(매개변수);
     }
+
      */
 }
 
