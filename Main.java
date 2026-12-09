@@ -1,4 +1,3 @@
-import java.util.Scanner;
 import java.util.Scanner; // import java.util.*; 프로그래머스는 통합 사용 가능
 void main()
 {
